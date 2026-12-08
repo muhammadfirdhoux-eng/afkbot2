@@ -40,16 +40,14 @@
     "max-reconnect-delay": 120000
   },
  
+
 "movement": {
-  "enabled": true,
+  "enabled": false,
   "sneak": {
     "enabled": true
-  },
-  "look-around": {
-    "enabled": true,
-    "interval": 5000
   }
 },
+
   
   "modules": {
     "avoidMobs": true,
