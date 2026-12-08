@@ -31,7 +31,7 @@
       "repeat": true,
       "repeat-delay": 240,
       "messages": [
-        "IG: SmoothDBest!"
+        "Follow SmoothDBest!"
       ]
     },
     "chat-log": true,
@@ -39,22 +39,18 @@
     "auto-reconnect-delay": 2000,
     "max-reconnect-delay": 120000
   },
-  "movement": {
-    "enabled": true,
-    "circle-walk": {
-      "enabled": true,
-      "radius": 4,
-      "speed": 3000
-    },
-    "look-around": {
-      "enabled": true,
-      "interval": 5000
-    },
-    "random-jump": {
-      "enabled": true,
-      "interval": 10000
-    }
+ 
+"movement": {
+  "enabled": true,
+  "sneak": {
+    "enabled": true
   },
+  "look-around": {
+    "enabled": true,
+    "interval": 5000
+  }
+},
+  
   "modules": {
     "avoidMobs": true,
     "combat": true,
