@@ -29,11 +29,9 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 240,
       "messages": [
-        "Developed By SmoothDbest",
-        "Follow SmoothDBest!",
-        "Join Brutal Crew DISCORD https://discord.gg/Hu4hmVyU2W"
+        "IG: SmoothDBest!",
       ]
     },
     "chat-log": true,
